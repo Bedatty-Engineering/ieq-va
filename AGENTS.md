@@ -45,3 +45,7 @@ npm run build
 - The validation workflow is repository-specific: preserve its build, Wrangler dry-run, and generated-route checks when adjusting CI.
 - The secrets scan is also a repository-specific workflow; keep it enabled for pull requests to `main` and manual runs.
 
+## README footer
+
+- End the repository README with the shared Bedatty Engineering footer from [the organization README](https://github.com/Bedatty-Engineering/.github/blob/main/README.md). Keep it identical across repositories.
+- Do not add a separate `Credits` section just to repeat Bedatty Engineering ownership or maintainer attribution. Keep license and copyright notices in their own section.

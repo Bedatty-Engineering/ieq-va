@@ -83,6 +83,7 @@ See [AGENTS.md](./AGENTS.md) for repository-specific contribution rules and [`.g
 
 ---
 
-<div align="center">
-  <sub>Maintained by <a href="https://github.com/Bedatty-Engineering">Bedatty Engineering</a></sub>
-</div>
+<p align="center">
+  <a href="https://github.com/Bedatty-Engineering"><strong>Bedatty Engineering</strong></a> — personal projects and experiments<br />
+  <sub>Thank you for stopping by.</sub>
+</p>
