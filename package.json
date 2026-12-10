@@ -9,10 +9,8 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@astrojs/tailwind": "^6.0.2",
-    "@lucide/astro": "^1.7.0",
-    "astro": "^5.6.1",
-    "tailwindcss": "^3.4.17",
+    "@lucide/astro": "^1.89.0",
+    "astro": "^7.5.0",
     "typescript": "^5.8.2"
   },
   "devDependencies": {
@@ -21,7 +19,12 @@
     "@semantic-release/git": "^11.0.1",
     "@semantic-release/github": "^12.0.9",
     "@semantic-release/release-notes-generator": "^14.1.1",
+    "@tailwindcss/vite": "^4.3.5",
     "conventional-changelog-conventionalcommits": "^9.3.1",
-    "semantic-release": "^25.0.8"
+    "semantic-release": "^25.0.8",
+    "tailwindcss": "^4.3.5"
+  },
+  "engines": {
+    "node": ">=22.23.4"
   }
 }

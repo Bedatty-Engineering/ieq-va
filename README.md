@@ -35,7 +35,7 @@ The pages are rendered at build time. The current project is intentionally stati
 
 ## 🚀 Run locally
 
-Requirements: Node.js and npm. Install dependencies and start Astro's development server:
+Requirements: Node.js 22.23.4 or newer and npm. Install dependencies and start Astro's development server:
 
 ```bash
 npm ci
