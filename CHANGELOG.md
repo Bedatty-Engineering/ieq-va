@@ -1,3 +1,13 @@
+# Changelog
+
+## [v1.0.1](https://github.com/Bedatty-Engineering/ieq-va/releases/tag/v1.0.1) (2026-12-10)
+
+## [1.0.1](https://github.com/Bedatty-Engineering/ieq-va/compare/v1.0.0...v1.0.1) (2026-12-10)
+
+### 🐛 Fixes
+
+* **ieq-va:** update vulnerable site dependencies ([#19](https://github.com/Bedatty-Engineering/ieq-va/issues/19)) — by &#64;bedatty ([3304f79](https://github.com/Bedatty-Engineering/ieq-va/commit/3304f793758bd60b597be99d894af15bdfef1567))
+
 ## [1.0.1](https://github.com/Bedatty-Engineering/ieq-va/compare/v1.0.0...v1.0.1) (2026-12-10)
 
 ### 🐛 Fixes
@@ -55,3 +65,4 @@
 
 * **config:** standardize routine workflow naming ([#16](https://github.com/Bedatty-Engineering/ieq-va/issues/16)) — by &#64;bedatty ([a15fb3f](https://github.com/Bedatty-Engineering/ieq-va/commit/a15fb3fa648bc0a5736ccda3d985c05c8c96d790))
 * **release:** add semantic release workflow ([#17](https://github.com/Bedatty-Engineering/ieq-va/issues/17)) — by &#64;bedatty ([bf860ce](https://github.com/Bedatty-Engineering/ieq-va/commit/bf860cecdeffde23d1696e1dddebe5c4883fcecb))
+
