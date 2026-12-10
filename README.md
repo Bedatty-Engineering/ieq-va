@@ -72,6 +72,10 @@ src/
 public/                         # Static images and public assets
 ```
 
+## 📦 Releases
+
+Stable releases are created from conventional commits merged into main. Release notes use emoji categories and credit the pull request author beside each change. See [GitHub Releases](https://github.com/Bedatty-Engineering/ieq-va/releases) for published versions.
+
 ## 🛠️ Development
 
 - Keep the site statically generated and content-first.
