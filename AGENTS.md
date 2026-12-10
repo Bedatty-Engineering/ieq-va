@@ -55,3 +55,10 @@ npm run build
 - Put repository maintenance in `.github/workflows/routine.yml`, including labels, stale item handling, merged-branch cleanup, and manual backmerge when the repository uses backmerge lanes.
 - Keep this file as a thin caller of `modules-hub` at the repository tier.
 - Do not name consumer workflows `self-*`; that prefix is reserved for `modules-hub` internal entrypoints. Name other workflows after their purpose.
+
+
+## Release workflow
+
+- Keep stable semantic release and changelog handling together in .github/workflows/release.yml, calling modules-hub reusable workflows at tier-1.
+- Use conventional commit messages. Release notes use emoji categories and credit the pull request author beside each change.
+- Keep pull request auto-approval as a job in .github/workflows/validate.yml; do not create a separate auto-approval workflow.
