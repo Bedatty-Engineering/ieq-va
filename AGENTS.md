@@ -1,51 +1,47 @@
-<table><tr>
-<td><img src="https://github.com/Bedatty-Engineering.png" alt="Bedatty Engineering" width="80" /></td>
-<td><h1>AGENTS.md</h1></td>
-</tr></table>
+<table border="0" cellspacing="0" cellpadding="0">
+  <tr>
+    <td><img src="https://github.com/Bedatty-Engineering.png" width="72" alt="Bedatty Engineering" /></td>
+    <td><h1>ieq-va agent guide</h1></td>
+  </tr>
+</table>
 
-Guidelines for AI agents working in this repository.
+Instructions for coding agents working on the institutional website for the 5th Quadrangular Gospel Church of Vila Arlindo.
 
-## Project Overview
+## Project boundaries
 
-Static institutional church website built with Astro, Tailwind CSS, and TypeScript. The current version is intentionally simple and content-first, but the structure must remain ready for future additions such as authentication, events, and API integrations.
+- Keep the site statically generated and content-first.
+- Do not add authentication, backend routes, event-processing logic, or client-side frameworks unless the project owner explicitly changes the scope.
+- Keep page-specific content and behavior within the matching `src/features/` area; shared page chrome belongs in `src/components/` and `src/layouts/`.
+- Keep visitor-facing site content in Portuguese. Keep source identifiers, code comments, and developer documentation in English.
+- Do not add private visitor information, credentials, or unpublished pastoral data to the repository.
 
-## Commands
+## Architecture and content
+
+- Astro pages in `src/pages/` provide the routes: home, agenda, groups, location, and about.
+- Use the existing `BaseLayout.astro` for the page shell and SEO metadata.
+- Content collections are defined in `src/content.config.ts`; follow their schemas and the matching `_template.md.txt` files when editing Markdown under `src/content/`.
+- Shared institutional copy, address, schedule highlights, and history live in `src/features/institucional/content/siteContent.ts`.
+- Type Astro component props explicitly with `interface Props`.
+- Use Tailwind utilities for layout and spacing. Prefer semantic reusable classes from `src/styles/global.css` for recurring patterns.
+- Preserve the warm, minimal, church-friendly visual language and responsive behavior.
+
+## README standard
+
+Keep `README.md` useful to a new contributor: state the repository's purpose, current capabilities, local setup and build commands, content-editing guidance, and a compact project map. Keep claims aligned with the current static Astro implementation. Include a Mermaid diagram only when it clarifies the visitor/build flow; use relevant emojis in its node labels. Update the README when routes, tooling, or content workflows change.
+
+## Validation
 
 ```bash
-npm run dev
+npm ci
 npm run build
-npm run preview
 ```
 
-`npm run build` is the main acceptance gate.
+`npm run build` is the main acceptance gate and checks content schemas as part of Astro's build. The repository validation workflow also performs a Wrangler deploy dry run and verifies the generated routes. Do not claim those remote checks passed based only on a local build.
 
-## Repository Structure
+## Repository maintenance
 
-```text
-src/
-  components/      # Reusable Astro UI components
-  layouts/         # Base layout with SEO and site chrome
-  lib/             # Placeholder data-layer entrypoints
-  pages/           # File-based routes
-  styles/          # Tailwind layers and global classes
-  types/           # Shared domain types
-public/
-  images/          # Static images
-```
-
-## Conventions
-
-- Keep the site fully static in this version.
-- Do not add authentication, backend routes, or event logic.
-- Keep UI concerns separate from future data-layer files in `src/lib`.
-- Type Astro props explicitly with `interface Props`.
-- Use `BaseLayout.astro` for page shell and SEO metadata.
-- Validate changes with `npm run build`.
-
-## Styling
-
-- Use Tailwind utilities for layout and spacing.
-- Prefer semantic global classes from `src/styles/global.css` for recurring patterns.
-- Keep the look warm, minimal, and church-friendly.
-- Do not introduce client-side frameworks.
+- Keep changes within the requested feature and preserve existing content and workflows.
+- Do not change Cloudflare deployment settings or introduce infrastructure beyond this static site without explicit approval.
+- The validation workflow is repository-specific: preserve its build, Wrangler dry-run, and generated-route checks when adjusting CI.
+- The secrets scan is also a repository-specific workflow; keep it enabled for pull requests to `main` and manual runs.
 
