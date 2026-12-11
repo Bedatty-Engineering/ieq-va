@@ -11,7 +11,7 @@
   "dependencies": {
     "@lucide/astro": "^1.89.0",
     "astro": "^7.5.0",
-    "typescript": "^5.8.2"
+    "typescript": "^7.0.2"
   },
   "devDependencies": {
     "@semantic-release/changelog": "^7.0.0",
