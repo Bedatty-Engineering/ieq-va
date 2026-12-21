@@ -9,9 +9,9 @@
     "preview": "astro preview"
   },
   "dependencies": {
-    "@lucide/astro": "^1.89.0",
-    "astro": "^7.5.0",
-    "typescript": "^7.0.2"
+    "@lucide/astro": "^1.94.0",
+    "astro": "^7.5.2",
+    "typescript": "^7.1.2"
   },
   "devDependencies": {
     "@semantic-release/changelog": "^7.0.0",
